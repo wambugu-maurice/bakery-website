@@ -3,7 +3,7 @@ function Gallery() {
   return (
     <section className="flex-col bg-[#E9DAC4]">
         <div className="flex mx-auto justify-center">
-            <h2 className="text-3xl p-5 mt-5">
+            <h2 className="text-3xl p-5 mt-5" data-aos="fade-up">
             Explore Our Wide Range Of Products</h2>
         </div>
 

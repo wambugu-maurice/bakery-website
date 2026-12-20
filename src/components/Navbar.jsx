@@ -2,7 +2,7 @@
 function Navbar() {
   return (
     <section className=" font-inter bg-[#8A5A1E] flex justify-around h-15
-     text-white fixed inset-0 z-100" >
+     text-white fixed inset-0 z-100" data-aos="fade-down">
         <div className="flex">
             <nav>
                 <ul className="flex p-5 gap-5">

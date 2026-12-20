@@ -2,17 +2,17 @@ function Products() {
   return (
     <section className="h-full bg-[#DCCBB0]">
       <div>
-        <div className="text-center p-5">
+        <div className="text-center p-5" data-aos="fade-up">
           <p className="text-2xl">Most Popular</p>
           <h2 className="text-3xl ">Birthday Cakes</h2>
         </div>
         <div className="flex gap-2 mx-auto justify-center">
-           <img className="w-100  rounded-[20px] hover:border-2"  src="/src/images/birthdayCake.jpg" alt="" /> 
-           <img className="w-100  rounded-[20px] hover:border-2"  src="/src/images/birthdayCake-1.jpg" alt="" />
-          <img  className="w-100  rounded-[20px] hover:border-2"  src="/src/images/birthdayCake-2.jpg" alt="" />
+           <img className="w-100  rounded-[20px] hover:border-2" data-aos="zoom-in" src="/src/images/birthdayCake.jpg" alt="" />
+           <img className="w-100  rounded-[20px] hover:border-2" data-aos="zoom-in" data-aos-delay="150" src="/src/images/birthdayCake-1.jpg" alt="" />
+          <img className="w-100  rounded-[20px] hover:border-2" data-aos="zoom-in" data-aos-delay="300" src="/src/images/birthdayCake-2.jpg" alt="" />
         </div>
       </div>
-      <div className="flex flex-col mx-auto justify-center items-center font-inter">
+      <div className="flex flex-col mx-auto justify-center items-center font-inter" data-aos="fade-up">
         <h2 className="font-inter text-3xl p-4">Signature Birthday Cakes — Customer Favorite</h2>
         <p className="max-w-270">There is a reason our birthday cakes are our top-selling creation year after year. 
           Every cake is handcrafted to order using real butter, farm-fresh eggs, and premium

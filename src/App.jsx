@@ -7,6 +7,8 @@ import Gallery from "./components/Gallery";
 import Products from "./components/Products";
 import Message from "./components/Message";
 import Art from "./components/Art";
+import OrderProcess from "./components/OrderProcess";
+import ContactUs from "./components/ContactUs";
 
 function App() {
   useEffect(() => {
@@ -25,6 +27,8 @@ function App() {
       <Products />
       <Message />
       <Art />
+      <OrderProcess />
+      <ContactUs />
     </section>
   )
 }
