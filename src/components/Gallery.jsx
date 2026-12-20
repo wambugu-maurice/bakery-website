@@ -6,7 +6,6 @@ function Gallery() {
             <h2 className="text-3xl p-5 mt-5" data-aos="fade-up">
             Explore Our Wide Range Of Products</h2>
         </div>
-
         <div className="flex flex-wrap mx-auto mt-5 justify-center gap-5 ">
             <div className="w-70 overflow-hidden" data-aos="zoom-in">
                 <img className="h-80 w-70 transition-transform duration-300 hover:scale-110" src="/src/images/bread-1.jpg" alt="" />
